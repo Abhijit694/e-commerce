@@ -30,22 +30,22 @@ A full-stack e-commerce web application built with MongoDB, Express.js, React, a
 
 
 
-## Instalation
+## Installation
 
 ### Backend setup
 
-cd backend
-npm install
+- cd backend
+- npm install
 
 ### Run backend
 
-npm run dev
+- npm run dev
 
 ### Frontend setup
 
-cd frontend
-npm install
+- cd frontend
+- npm install
 
 ### Frontend run
 
-npm run dev
+- npm run dev
